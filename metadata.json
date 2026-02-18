@@ -1,0 +1,8 @@
+{
+  "name": "CreatorFlow AI",
+  "description": "A professional SaaS platform designed for global creators to generate, edit, and record short-form video content using AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
